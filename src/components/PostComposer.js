@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import "./App.css";
 
-const API = "http://localhost:4000/api";
+const API = "https://mysocial-backend-6.onrender.com/api";
 
 export default function PostComposer({ token, user }) {
   const [newPost, setNewPost] = useState("");

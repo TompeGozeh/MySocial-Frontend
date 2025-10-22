@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import axios from "axios";
 import "./App.css";
 
-const API = "http://localhost:4000/api";
+const API = "https://mysocial-backend-6.onrender.com/api";
 
 export default function Feed({ token }) {
   const [posts, setPosts] = useState([]);
